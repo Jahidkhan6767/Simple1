@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Small Invitation ✨</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="heart-bg"></div>
+
+  <!-- Main Container -->
+  <div class="card-container">
+    <form id="inviteForm" action="https://formspree.io/f/mqerwayn" method="POST">
+      
+      <!-- Step 1: Casual Coffee & Walk Proposal -->
+      <div class="step active" id="step1">
+        <div class="img-wrapper">
+          <!-- Updated Line 22 Image: Warm Aesthetic Sunset Walk Vibe -->
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Warm Sunset Walk Vibe" class="hero-img">
+        </div>
+        <h1 class="romantic-title">Hey Surbhi! ✨</h1>
+        <p class="subtitle">Work has been busy, but chatting with you over the last few days has been awesome.</p>
+        <h2>Would you like to grab coffee, snacks, and go for a relaxing walk after work? ☕</h2>
+        <div class="btn-group">
+          <button type="button" id="yesBtn" class="btn-yes">Yes, I'd love to! 😊</button>
+          <button type="button" id="noBtn" class="btn-no">Maybe next time</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Pick a Day (Jammu Vibe) -->
+      <div class="step" id="step2">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Scenic Mountains" class="hero-img">
+        </div>
+        <h2 class="step-title">When are you free? 🗓️</h2>
+        <p class="subtitle">Bring some of that calm Jammu mountain energy to our coffee break!</p>
+        <input type="date" id="datePicker" name="Date" required>
+        <br><br>
+        <button type="button" id="next1" class="btn-next">Next ✨</button>
+      </div>
+
+      <!-- Step 3: Time Selection (Evening Walk Theme) -->
+      <div class="step" id="step3">
+        <div class="img-wrapper">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Cozy Evening" class="hero-img">
+        </div>
+        <h2 class="step-title">What time works best? ⏰</h2>
+        <select id="timePicker" name="Time">
+          <option value="Right after work (5:30 PM)">Right after work (5:30 PM)</option>
+          <option value="Sunset Walk & Coffee (6:30 PM)">Sunset Walk & Coffee (6:30 PM)</option>
+          <option value="Weekend Evening Snack (5:00 PM)">Weekend Evening Snack (5:00 PM)</option>
+        </select>
+        <br><br>
+        <button type="button" id="next2" class="btn-next">Next ✨</button>
+      </div>
+
+      <!-- Step 4: Food & Snack Choices (Jammu Favorites & Coffee) -->
+      <div class="step" id="step4">
+        <h2 class="step-title">What are we having? 😋</h2>
+        <p class="subtitle">Pick your favorite treat for our quick break!</p>
+        
+        <div class="food-grid">
+          <label class="food-card">
+            <input type="radio" name="Food Choice" value="Coffee & Evening Walk" checked>
+            <div class="food-content">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=300&q=80" alt="Coffee">
+              <span>Coffee & Walk ☕</span>
+            </div>
+          </label>
+
+          <label class="food-card">
+            <input type="radio" name="Food Choice" value="Jammu Special Kaladi Kulcha">
+            <div class="food-content">
+              <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=300&q=80" alt="Kaladi Kulcha">
+              <span>Kaladi Kulcha 🧀</span>
+            </div>
+          </label>
+
+          <label class="food-card">
+            <input type="radio" name="Food Choice" value="Hyderabadi Biryani">
+            <div class="food-content">
+              <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=300&q=80" alt="Biryani">
+              <span>Classic Biryani 🍲</span>
+            </div>
+          </label>
+
+          <label class="food-card">
+            <input type="radio" name="Food Choice" value="Dessert & Ice Cream">
+            <div class="food-content">
+              <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=300&q=80" alt="Dessert">
+              <span>Desserts & Ice Cream 🍨</span>
+            </div>
+          </label>
+        </div>
+
+        <button type="submit" id="done" class="btn-submit">See you then! ✨</button>
+      </div>
+
+      <!-- Final Step -->
+      <div class="step" id="final">
+        <h1 class="romantic-title">Awesome! 🎉</h1>
+        <h2 id="finalMsg">Looking forward to our walk and chat! ✨</h2>
+        <p class="subtitle">See you soon! From Afghan</p>
+        <canvas id="confetti"></canvas>
+      </div>
+
+    </form>
+  </div>
+
+  <!-- Canvas Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
